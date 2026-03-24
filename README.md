@@ -4,6 +4,8 @@ An interactive behavioral data story exploring how viewing behavior changes acro
 
 `Afterglow` is a cinematic data story about the patterns people leave behind after they press play.
 
+![Afterglow social preview](/Users/nisargabhaskar/Documents/trial/public/social-preview.svg)
+
 This project is designed to feel closer to a Netflix-style internal analytics story than a generic dashboard. The focus is on visual clarity, storytelling flow, restrained interactions, and polished presentation rather than heavy ML or backend complexity.
 
 ## What It Shows
@@ -50,6 +52,12 @@ The production output is generated in `dist/`.
 - Large editorial typography and generous whitespace
 - Smooth, lightweight interactions instead of heavy dashboard chrome
 - Simulated but believable data patterns to support the narrative
+
+## Sharing Assets
+
+- Social preview image: [public/social-preview.svg](/Users/nisargabhaskar/Documents/trial/public/social-preview.svg)
+- The app metadata in [index.html](/Users/nisargabhaskar/Documents/trial/index.html) is set up for Open Graph and Twitter cards
+- You can reuse the same preview image for the GitHub repository social preview and project thumbnail
 
 ## Suggested Portfolio Description
 

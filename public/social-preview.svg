@@ -1,0 +1,27 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="630" fill="#0C1117"/>
+  <circle cx="183" cy="89" r="215" fill="#FF6B57" fill-opacity="0.16"/>
+  <circle cx="1049" cy="152" r="180" fill="#69A7FF" fill-opacity="0.14"/>
+  <rect x="58" y="64" width="1084" height="502" rx="34" fill="#101721" stroke="rgba(255,255,255,0.08)"/>
+  <text x="92" y="132" fill="#FFB347" font-family="Arial, sans-serif" font-size="18" letter-spacing="4.5">BEHAVIORAL DATA STORY</text>
+  <text x="92" y="206" fill="#F4EFE7" font-family="Georgia, serif" font-size="74" font-weight="700">Afterglow</text>
+  <text x="92" y="252" fill="rgba(244,239,231,0.68)" font-family="Arial, sans-serif" font-size="28">
+    A cinematic view of when people watch, how long they stay, and what keeps them engaged.
+  </text>
+  <rect x="92" y="308" width="680" height="188" rx="24" fill="#0E151F" stroke="rgba(255,255,255,0.08)"/>
+  <line x1="124" y1="448" x2="740" y2="448" stroke="rgba(255,255,255,0.08)"/>
+  <line x1="124" y1="398" x2="740" y2="398" stroke="rgba(255,255,255,0.08)"/>
+  <path d="M126 420C176 421 209 413 250 389C289 366 320 309 383 315C442 321 468 398 524 399C573 399 604 339 660 337C691 336 714 348 738 358" stroke="#FFB347" stroke-width="6" stroke-linecap="round"/>
+  <path d="M126 431C176 431 209 427 250 418C291 409 320 359 383 341C444 323 477 314 524 321C570 328 611 365 660 359C695 355 716 333 738 311" stroke="#FF6B57" stroke-width="6" stroke-linecap="round"/>
+  <rect x="804" y="308" width="246" height="188" rx="24" fill="#0E151F" stroke="rgba(255,255,255,0.08)"/>
+  <text x="834" y="358" fill="#FFB347" font-family="Arial, sans-serif" font-size="15" letter-spacing="3">LIVE READ</text>
+  <text x="834" y="417" fill="#F4EFE7" font-family="Georgia, serif" font-size="46" font-weight="700">11:00 PM</text>
+  <text x="834" y="452" fill="#FF6B57" font-family="Arial, sans-serif" font-size="24">+18 min weekend lift</text>
+  <text x="834" y="486" fill="rgba(244,239,231,0.68)" font-family="Arial, sans-serif" font-size="18">
+    Peak viewing shifts later
+  </text>
+  <rect x="92" y="520" width="162" height="18" rx="9" fill="#FF6B57"/>
+  <rect x="268" y="520" width="162" height="18" rx="9" fill="#FFB347"/>
+  <rect x="444" y="520" width="162" height="18" rx="9" fill="#69A7FF"/>
+  <rect x="620" y="520" width="162" height="18" rx="9" fill="#8BD3C7"/>
+</svg>
