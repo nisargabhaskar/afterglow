@@ -4,7 +4,7 @@ An interactive behavioral data story exploring how viewing behavior changes acro
 
 `Afterglow` is a cinematic data story about the patterns people leave behind after they press play.
 
-![Afterglow social preview](/Users/nisargabhaskar/Documents/trial/public/social-preview.svg)
+![Afterglow social preview](./public/social-preview.svg)
 
 This project is designed to feel closer to a Netflix-style internal analytics story than a generic dashboard. The focus is on visual clarity, storytelling flow, restrained interactions, and polished presentation rather than heavy ML or backend complexity.
 
@@ -25,9 +25,9 @@ This project is designed to feel closer to a Netflix-style internal analytics st
 
 ## Project Structure
 
-- [src/App.tsx](/Users/nisargabhaskar/Documents/trial/src/App.tsx): main application, simulated data, chart components, and story flow
-- [src/styles.css](/Users/nisargabhaskar/Documents/trial/src/styles.css): visual system, layout, typography, and responsive styling
-- [package.json](/Users/nisargabhaskar/Documents/trial/package.json): scripts and dependencies
+- [src/App.tsx](./src/App.tsx): main application, simulated data, chart components, and story flow
+- [src/styles.css](./src/styles.css): visual system, layout, typography, and responsive styling
+- [package.json](./package.json): scripts and dependencies
 
 ## Running Locally
 
@@ -55,8 +55,8 @@ The production output is generated in `dist/`.
 
 ## Sharing Assets
 
-- Social preview image: [public/social-preview.svg](/Users/nisargabhaskar/Documents/trial/public/social-preview.svg)
-- The app metadata in [index.html](/Users/nisargabhaskar/Documents/trial/index.html) is set up for Open Graph and Twitter cards
+- Social preview image: [public/social-preview.svg](./public/social-preview.svg)
+- The app metadata in [index.html](./index.html) is set up for Open Graph and Twitter cards
 - You can reuse the same preview image for the GitHub repository social preview and project thumbnail
 
 ## Suggested Portfolio Description
